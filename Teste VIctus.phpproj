@@ -1,0 +1,12 @@
+﻿<Project Sdk="Devsense.Php.Sdk">
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>5fb6afe1-ceb0-b87b-e713-29dbb4f8d9c5</ProjectGuid>
+  </PropertyGroup>
+  <PropertyGroup>
+    <EnvName>PHPDev</EnvName>
+    <RuntimeVersion>8.5</RuntimeVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="app\" />
+  </ItemGroup>
+</Project>

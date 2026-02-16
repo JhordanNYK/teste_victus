@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Permite cabeçalhos de autorização para o JWT
+RewriteCond %{HTTP:Authorization} ^(.*)
+RewriteRule .* - [e=HTTP_AUTHORIZATION:%1]
+
+# Encaminha todas as rotas que não são ficheiros ou pastas reais para o index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
